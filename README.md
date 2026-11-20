@@ -31,6 +31,10 @@
 * [HTMLButcher](https://github.com/RangelReale/htmlbutcher) - open-sourced shareware to slice HTML image designs to HTML table layouts (before CSS was widespread) [***wxWidgets***, ***Desktop***]
 * [ECAPPLog](https://github.com/RangelReale/ecapplog) - ECAppLog is a networked logging GUI, intended to be used by programmers debugging code in a local computer
 * [favdir](https://github.com/rrgmc/favdir) - Desktop app for local directories favorites and quick actions. [Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Mirante](https://github.com/rrgmc/mirante) - A personal desktop dashboard for all of one person's work, with groups, projects, tasks and pluggable modules. [***Qt6***, ***Desktop***] ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Icon Email Check](https://github.com/rrgmc/icon-email-check) - Tray app for macOS, Windows and Linux that shows the unread email count of one or more accounts on its icon. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Dev Asset Cleaner](https://github.com/rrgmc/dev-asset-cleaner) - Tracks the space taken by build folders and caches left by programming tools, and frees it with one click. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [QGPUI](https://github.com/RangelReale/qgpui) - Installs [QuestPorts](https://questports.com) games on a Meta Quest headset from a Windows PC or a Mac. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [MSGUI](https://github.com/RangelReale/msgui) - GUI for metashell, a C++ template debugging tool [***Qt5***, ***Desktop***]
 * [Gameandwatch](https://github.com/RangelReale/gameandwatch) - Game & Watch game simulators based on [Madrigal](http://www.madrigaldesign.it/sim/) [***SDL***]
 * [DTEL - Ducktape Event Loop](https://github.com/RangelReale/dtel) - An event loop implementation for the [https://duktape.org/](ducktape) embeddable Javascript engine
@@ -45,6 +49,8 @@
 
 * [KaraokeMachine](https://github.com/rrgmc/karaokemachine) - A karaoke machine that behaves like a commercial home unit. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [KM Video Tools](https://github.com/rrgmc/km-video-tools) - Fetch karaoke video songs with yt-dlp, in the most suitable format.  ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [TickTapDrum](https://github.com/rrgmc/ticktapdrum) - Makes drum beats with no music knowledge needed: tap a box in the grid, and a drum plays at that moment. Desktop, Android and iOS. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Dreame Control](https://github.com/rrgmc/dreame-control) - An open replacement for the Dreamehome app, to control Dreame robot vacuums from a computer or an Android phone. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
@@ -52,7 +58,14 @@
 * [peopleface](https://github.com/rrgmc/peopleface) - Android app to remember people's names. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [ClassApp Triage](https://github.com/rrgmc/classapptriage) - Alternative implementation of ClassApp school-comminication app. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [CK Karaoke](https://github.com/rrgmc/ck-karaoke) - Remote control for karaoke units. It works with the Videoke VSK family and with units sold under the CooKara and RafKara names. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* 
+* [Cooking Clock](https://github.com/rrgmc/cooking-clock) - Android app for running several kitchen countdown timers at once. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Android Dev Settings](https://github.com/rrgmc/android-dev-settings) - Android app that toggles the most used developer settings without opening Developer options. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+
+![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=fff)
+
+* [kid-catgame-ai](https://github.com/RangelReale/kid-catgame-ai) - A 2D platform game with a cat, made by a father and his 6-year-old daughter. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [kid-catgame-3d-ai](https://github.com/RangelReale/kid-catgame-3d-ai) - The cat game in 3D, also running on the Meta Quest 3. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+
 
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)
 
