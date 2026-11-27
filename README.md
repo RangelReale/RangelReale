@@ -19,6 +19,7 @@
     * [panyl-plugins](https://github.com/RangelReale/panyl-plugins) - Plugins for panyl.
     * [panyl-ecapplog](https://github.com/RangelReale/panyl-ecapplog) - [ECAPPLog](https://github.com/RangelReale/ecapplog) plugin for panyl.
 * [qdiimpl](https://github.com/rrgmc/qdiimpl) - Quick'n'Dirty Interface Implementation
+* [ai-contextview](https://github.com/rrgmc/ai-contextview) - A front end for Claude's questions: each question appears in a docked panel next to the document passage and the code it is about. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 
 
 #### Forked / contribution
@@ -60,6 +61,7 @@
 * [CK Karaoke](https://github.com/rrgmc/ck-karaoke) - Remote control for karaoke units. It works with the Videoke VSK family and with units sold under the CooKara and RafKara names. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [Cooking Clock](https://github.com/rrgmc/cooking-clock) - Android app for running several kitchen countdown timers at once. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [Android Dev Settings](https://github.com/rrgmc/android-dev-settings) - Android app that toggles the most used developer settings without opening Developer options. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [TLPT Clock](https://github.com/RangelReale/tlpt-clock) - A native Android poker clock for home games. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 
 ![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=fff)
 
