@@ -19,7 +19,7 @@
     * [panyl-plugins](https://github.com/RangelReale/panyl-plugins) - Plugins for panyl.
     * [panyl-ecapplog](https://github.com/RangelReale/panyl-ecapplog) - [ECAPPLog](https://github.com/RangelReale/ecapplog) plugin for panyl.
 * [qdiimpl](https://github.com/rrgmc/qdiimpl) - Quick'n'Dirty Interface Implementation
-* [ai-contextview](https://github.com/rrgmc/ai-contextview) - A front end for Claude's questions: each question appears in a docked panel next to the document passage and the code it is about. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [ai-incontext](https://github.com/rrgmc/ai-incontext) - A front end for Claude's questions: each question appears in a docked panel next to the document passage and the code it is about. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 
 
 #### Forked / contribution
@@ -36,6 +36,8 @@
 * [Icon Email Check](https://github.com/rrgmc/icon-email-check) - Tray app for macOS, Windows and Linux that shows the unread email count of one or more accounts on its icon. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [Dev Asset Cleaner](https://github.com/rrgmc/dev-asset-cleaner) - Tracks the space taken by build folders and caches left by programming tools, and frees it with one click. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [QGPUI](https://github.com/RangelReale/qgpui) - Installs [QuestPorts](https://questports.com) games on a Meta Quest headset from a Windows PC or a Mac. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Mirante Pages](https://github.com/rrgmc/mirantepages) - Desktop app that files web pages by group, project and task, and opens each set again as tabs. With a Chrome extension. [***Qt6***, ***Desktop***] ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [High Raven](https://github.com/rrgmc/highraven) - Shows every AI coding session on all your computers in one window: which wait for you, which are working, and which are done. For Claude Code, Codex and Antigravity. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [MSGUI](https://github.com/RangelReale/msgui) - GUI for metashell, a C++ template debugging tool [***Qt5***, ***Desktop***]
 * [Gameandwatch](https://github.com/RangelReale/gameandwatch) - Game & Watch game simulators based on [Madrigal](http://www.madrigaldesign.it/sim/) [***SDL***]
 * [DTEL - Ducktape Event Loop](https://github.com/RangelReale/dtel) - An event loop implementation for the [https://duktape.org/](ducktape) embeddable Javascript engine
@@ -51,6 +53,7 @@
 * [KaraokeMachine](https://github.com/rrgmc/karaokemachine) - A karaoke machine that behaves like a commercial home unit. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [KM Video Tools](https://github.com/rrgmc/km-video-tools) - Fetch karaoke video songs with yt-dlp, in the most suitable format.  ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [TickTapDrum](https://github.com/rrgmc/ticktapdrum) - Makes drum beats with no music knowledge needed: tap a box in the grid, and a drum plays at that moment. Desktop, Android and iOS. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [PianoMachine](https://github.com/rrgmc/pianomachine) - Learn to play songs from MIDI and KAR files, on any instrument, alone or in a band rehearsal. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [Dreame Control](https://github.com/rrgmc/dreame-control) - An open replacement for the Dreamehome app, to control Dreame robot vacuums from a computer or an Android phone. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 
 
@@ -62,6 +65,18 @@
 * [Cooking Clock](https://github.com/rrgmc/cooking-clock) - Android app for running several kitchen countdown timers at once. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [Android Dev Settings](https://github.com/rrgmc/android-dev-settings) - Android app that toggles the most used developer settings without opening Developer options. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [TLPT Clock](https://github.com/RangelReale/tlpt-clock) - A native Android poker clock for home games. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [MultiMed](https://github.com/rrgmc/multimed) - Android app that reminds you to take your medicines, each on its own schedule. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+
+
+![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
+
+* [AI Account Switch](https://github.com/rrgmc/ai-account-switch) - macOS menu bar app to use several Claude or ChatGPT desktop accounts side by side. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+
+* [MIDIBT Home](https://github.com/rrgmc/midibt-home) - Shows which device holds a shared Bluetooth LE MIDI interface, and helps hand it over to another one. Android, iOS, macOS and Windows. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+
 
 ![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=fff)
 
