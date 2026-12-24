@@ -31,8 +31,7 @@
 
 * [HTMLButcher](https://github.com/RangelReale/htmlbutcher) - open-sourced shareware to slice HTML image designs to HTML table layouts (before CSS was widespread) [***wxWidgets***, ***Desktop***]
 * [ECAPPLog](https://github.com/RangelReale/ecapplog) - ECAppLog is a networked logging GUI, intended to be used by programmers debugging code in a local computer
-* [favdir](https://github.com/rrgmc/favdir) - Desktop app for local directories favorites and quick actions. [Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [Mirante](https://github.com/rrgmc/mirante) - A personal desktop dashboard for all of one person's work, with groups, projects, tasks and pluggable modules. [***Qt6***, ***Desktop***] ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [favdir](https://github.com/rrgmc/favdir) - Desktop app for local directories favorites and quick actions. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [Icon Email Check](https://github.com/rrgmc/icon-email-check) - Tray app for macOS, Windows and Linux that shows the unread email count of one or more accounts on its icon. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [Dev Asset Cleaner](https://github.com/rrgmc/dev-asset-cleaner) - Tracks the space taken by build folders and caches left by programming tools, and frees it with one click. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [QGPUI](https://github.com/RangelReale/qgpui) - Installs [QuestPorts](https://questports.com) games on a Meta Quest headset from a Windows PC or a Mac. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
