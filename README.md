@@ -6,20 +6,20 @@
 
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 
+* [OSIN](https://github.com/RangelReale/osin) -  one of the first Golang OAuth2 server frameworks. Donated to [RedHat/Openshift](https://github.com/openshift/osin) as it was a critical part of their code. [***net/http***]
 * [debefix](https://github.com/rrgmc/debefix) - Go library to seed database data and/or create fixtures for DB tests, with data relationships.
    * [debefix-sample-app](https://github.com/rrgmc/debefix-sample-app) - real-world sample of debefix, based on clean architecture, with transport, service, and storage separations. It uses debefix for seeding, test 
      fixtures, and integration tests.
-* [OSIN](https://github.com/RangelReale/osin) -  one of the first Golang OAuth2 server frameworks. Donated to [RedHat/Openshift](https://github.com/openshift/osin) as it was a critical part of their code. [***net/http***]
+* [panyl](https://github.com/RangelReale/panyl) - Panyl (Parse ANY Log) is a Golang library to parse logs that may have mixed formats, like log files for multiple services in the same file.
+    * [panyl-plugins](https://github.com/RangelReale/panyl-plugins) - Plugins for panyl.
+    * [panyl-cli](https://github.com/RangelReale/panyl-cli) - Cli generator for panyl.
+    * [panyl-ecapplog](https://github.com/RangelReale/panyl-ecapplog) - [ECAPPLog](https://github.com/RangelReale/ecapplog) plugin for panyl.
+    * [panyl-cli-sample](https://github.com/RangelReale/panyl-cli-sample) - Complete sample for panyl-cli.
+* [ai-incontext](https://github.com/rrgmc/ai-incontext) - A front end for Claude's questions: each question appears in a docked panel next to the document passage and the code it is about. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [qdiimpl](https://github.com/rrgmc/qdiimpl) - Quick'n'Dirty Interface Implementation
 * [InReq](https://github.com/rrgmc/inreq) - http request to struct.
 * [trcache](https://github.com/rrgmc/trcache) - strongly-typed generics-based cache library wrappers.
 * [sqldimel](https://github.com/RangelReale/sqldimel) - SQL DML query builder.
-* [panyl](https://github.com/RangelReale/panyl) - Panyl (Parse ANY Log) is a Golang library to parse logs that may have mixed formats, like log files for multiple services in the same file.
-    * [panyl-cli](https://github.com/RangelReale/panyl-cli) - Cli generator for panyl.
-    * [panyl-cli-sample](https://github.com/RangelReale/panyl-cli-sample) - Complete sample for panyl-cli.
-    * [panyl-plugins](https://github.com/RangelReale/panyl-plugins) - Plugins for panyl.
-    * [panyl-ecapplog](https://github.com/RangelReale/panyl-ecapplog) - [ECAPPLog](https://github.com/RangelReale/ecapplog) plugin for panyl.
-* [qdiimpl](https://github.com/rrgmc/qdiimpl) - Quick'n'Dirty Interface Implementation
-* [ai-incontext](https://github.com/rrgmc/ai-incontext) - A front end for Claude's questions: each question appears in a docked panel next to the document passage and the code it is about. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 
 
 #### Forked / contribution
@@ -29,14 +29,14 @@
 
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-* [HTMLButcher](https://github.com/RangelReale/htmlbutcher) - open-sourced shareware to slice HTML image designs to HTML table layouts (before CSS was widespread) [***wxWidgets***, ***Desktop***]
-* [ECAPPLog](https://github.com/RangelReale/ecapplog) - ECAppLog is a networked logging GUI, intended to be used by programmers debugging code in a local computer
-* [favdir](https://github.com/rrgmc/favdir) - Desktop app for local directories favorites and quick actions. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [Icon Email Check](https://github.com/rrgmc/icon-email-check) - Tray app for macOS, Windows and Linux that shows the unread email count of one or more accounts on its icon. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [Dev Asset Cleaner](https://github.com/rrgmc/dev-asset-cleaner) - Tracks the space taken by build folders and caches left by programming tools, and frees it with one click. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [QGPUI](https://github.com/RangelReale/qgpui) - Installs [QuestPorts](https://questports.com) games on a Meta Quest headset from a Windows PC or a Mac. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [Mirante Pages](https://github.com/rrgmc/mirantepages) - Desktop app that files web pages by group, project and task, and opens each set again as tabs. With a Chrome extension. [***Qt6***, ***Desktop***] ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [High Raven](https://github.com/rrgmc/highraven) - Shows every AI coding session on all your computers in one window: which wait for you, which are working, and which are done. For Claude Code, Codex and Antigravity. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Mirante Pages](https://github.com/rrgmc/mirantepages) - Desktop app that files web pages by group, project and task, and opens each set again as tabs. With a Chrome extension. [***Qt6***, ***Desktop***] ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [favdir](https://github.com/rrgmc/favdir) - Desktop app for local directories favorites and quick actions. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [ECAPPLog](https://github.com/RangelReale/ecapplog) - ECAppLog is a networked logging GUI, intended to be used by programmers debugging code in a local computer
+* [Dev Asset Cleaner](https://github.com/rrgmc/dev-asset-cleaner) - Tracks the space taken by build folders and caches left by programming tools, and frees it with one click. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Icon Email Check](https://github.com/rrgmc/icon-email-check) - Tray app for macOS, Windows and Linux that shows the unread email count of one or more accounts on its icon. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [QGPUI](https://github.com/RangelReale/qgpui) - Installs [QuestPorts](https://questports.com) games on a Meta Quest headset from a Windows PC or a Mac. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [HTMLButcher](https://github.com/RangelReale/htmlbutcher) - open-sourced shareware to slice HTML image designs to HTML table layouts (before CSS was widespread) [***wxWidgets***, ***Desktop***]
 * [MSGUI](https://github.com/RangelReale/msgui) - GUI for metashell, a C++ template debugging tool [***Qt5***, ***Desktop***]
 * [Gameandwatch](https://github.com/RangelReale/gameandwatch) - Game & Watch game simulators based on [Madrigal](http://www.madrigaldesign.it/sim/) [***SDL***]
 * [DTEL - Ducktape Event Loop](https://github.com/RangelReale/dtel) - An event loop implementation for the [https://duktape.org/](ducktape) embeddable Javascript engine
@@ -50,21 +50,21 @@
 ![Rust](https://img.shields.io/badge/Rust-%23000000.svg?e&logo=rust&logoColor=white)
 
 * [KaraokeMachine](https://github.com/rrgmc/karaokemachine) - A karaoke machine that behaves like a commercial home unit. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [KM Video Tools](https://github.com/rrgmc/km-video-tools) - Fetch karaoke video songs with yt-dlp, in the most suitable format.  ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [TickTapDrum](https://github.com/rrgmc/ticktapdrum) - Makes drum beats with no music knowledge needed: tap a box in the grid, and a drum plays at that moment. Desktop, Android and iOS. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [PianoMachine](https://github.com/rrgmc/pianomachine) - Learn to play songs from MIDI and KAR files, on any instrument, alone or in a band rehearsal. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [TickTapDrum](https://github.com/rrgmc/ticktapdrum) - Makes drum beats with no music knowledge needed: tap a box in the grid, and a drum plays at that moment. Desktop, Android and iOS. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [Dreame Control](https://github.com/rrgmc/dreame-control) - An open replacement for the Dreamehome app, to control Dreame robot vacuums from a computer or an Android phone. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [KM Video Tools](https://github.com/rrgmc/km-video-tools) - Fetch karaoke video songs with yt-dlp, in the most suitable format.  ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
   
-* [peopleface](https://github.com/rrgmc/peopleface) - Android app to remember people's names. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [ClassApp Triage](https://github.com/rrgmc/classapptriage) - Alternative implementation of ClassApp school-comminication app. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [CK Karaoke](https://github.com/rrgmc/ck-karaoke) - Remote control for karaoke units. It works with the Videoke VSK family and with units sold under the CooKara and RafKara names. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [Cooking Clock](https://github.com/rrgmc/cooking-clock) - Android app for running several kitchen countdown timers at once. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [Android Dev Settings](https://github.com/rrgmc/android-dev-settings) - Android app that toggles the most used developer settings without opening Developer options. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-* [TLPT Clock](https://github.com/RangelReale/tlpt-clock) - A native Android poker clock for home games. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [peopleface](https://github.com/rrgmc/peopleface) - Android app to remember people's names. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 * [MultiMed](https://github.com/rrgmc/multimed) - Android app that reminds you to take your medicines, each on its own schedule. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [TLPT Clock](https://github.com/RangelReale/tlpt-clock) - A native Android poker clock for home games. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Android Dev Settings](https://github.com/rrgmc/android-dev-settings) - Android app that toggles the most used developer settings without opening Developer options. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [Cooking Clock](https://github.com/rrgmc/cooking-clock) - Android app for running several kitchen countdown timers at once. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
+* [ClassApp Triage](https://github.com/rrgmc/classapptriage) - Alternative implementation of ClassApp school-comminication app. ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
